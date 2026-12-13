@@ -1,0 +1,21 @@
+name: Academic question
+description: Use this only if Discussions are not available. Prefer Discussions for questions.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questions are public and help classmates too. Do not post assignment
+        solutions, marks or personal details. For anything personal, contact the instructor directly.
+  - type: input
+    id: topic
+    attributes:
+      label: Module and lecture
+      placeholder: Module 2, lecture 3
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Say what you tried and where you got stuck.
+    validations:
+      required: true

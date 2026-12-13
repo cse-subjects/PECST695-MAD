@@ -1,0 +1,33 @@
+name: Report a problem with course material
+description: A mistake in the notes, a broken link, or code that does not work.
+labels: ["resource-issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Do not include assignment solutions, marks or personal details.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - Mistake in notes or slides
+        - Broken link or missing file
+        - Code does not work
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where is it?
+      description: Page address or file path.
+      placeholder: https://cse-subjects.github.io/PECST695-MAD/module-01/lecture-02/
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong, and what did you expect?
+    validations:
+      required: true

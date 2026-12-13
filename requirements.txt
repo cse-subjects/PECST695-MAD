@@ -1,0 +1,6 @@
+# Website build dependencies. Pinned so every build is identical.
+mkdocs==1.6.1
+mkdocs-material==9.8.2
+mkdocs-awesome-nav==3.3.0
+pymdown-extensions==13.1.2
+PyYAML==6.0.4

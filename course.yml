@@ -1,0 +1,42 @@
+# Course identity. The website and the scripts read this file.
+# Edit it, commit, push: the site rebuilds with the new values.
+# Leave a value as "To be confirmed" until you have the official information.
+
+course:
+  name: "Mobile Application Development"
+  code: "PECST695"
+  short_name: "MAD"
+  semester: 6
+  academic_year: "2026-2027"
+  department: "Computer Science and Engineering"
+  university: "APJ Abdul Kalam Technological University (KTU)"
+  college: "To be confirmed"
+  instructor: "Rahul Babu"
+  organization: "cse-subjects"
+  repository: "PECST695-MAD"
+  default_branch: "main"
+
+theme:
+  # Accent colour for links, the header rule and the module track.
+  # Keep contrast at 4.5:1 or more against white (light) and #1E2329 (dark).
+  accent: "#0E7C66"
+  accent_dark: "#5CC8AE"
+
+# One entry per module. status: upcoming | current | done
+# Set title from the official syllabus; leave it empty until then.
+modules:
+  - number: 1
+    title:
+    status: upcoming
+  - number: 2
+    title:
+    status: upcoming
+  - number: 3
+    title:
+    status: upcoming
+  - number: 4
+    title:
+    status: upcoming
+  - number: 5
+    title:
+    status: upcoming

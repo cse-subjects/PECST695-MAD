@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  {% set t = config.extra.course_theme or {} %}
+  <style>
+    :root {
+      --course-accent: {{ t.accent | default("#0E7C66") }};
+      --course-accent-dark: {{ t.accent_dark | default("#5CC8AE") }};
+    }
+  </style>
+{% endblock %}

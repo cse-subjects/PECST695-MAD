@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question about the course
+    url: https://github.com/cse-subjects/PECST695-MAD/discussions
+    about: Questions about lectures, concepts and practicals go in Discussions.

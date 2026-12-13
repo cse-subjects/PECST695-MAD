@@ -1,0 +1,373 @@
+/* Course portal styles, shared by every course built from course-template.
+   The accent colour comes from course.yml via overrides/main.html. */
+
+/* ---- Tokens ------------------------------------------------------------ */
+
+[data-md-color-scheme="default"] {
+  --course-ink: #1b2228;
+  --course-muted: #56616a;
+  --course-rule: #d8dcd6;
+  --course-surface: #f4f5f3;
+  --course-on-accent: #ffffff;
+  --course-link: var(--course-accent);
+
+  --md-default-fg-color: var(--course-ink);
+  --md-typeset-color: var(--course-ink);
+  --md-default-fg-color--light: var(--course-muted);
+  --md-code-bg-color: var(--course-surface);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 210;
+  --md-default-bg-color: #1e2329;
+  --course-ink: #e4e8ec;
+  --course-muted: #a3adb6;
+  --course-rule: #39414a;
+  --course-surface: #262c33;
+  --course-on-accent: #10161b;
+  --course-link: var(--course-accent-dark);
+
+  --md-typeset-color: var(--course-ink);
+  --md-default-fg-color--light: var(--course-muted);
+  --md-code-bg-color: var(--course-surface);
+}
+
+[data-md-color-primary="custom"],
+[data-md-color-accent="custom"] {
+  --md-primary-fg-color: var(--course-link);
+  --md-primary-fg-color--light: var(--course-link);
+  --md-primary-fg-color--dark: var(--course-link);
+  --md-primary-bg-color: var(--course-on-accent);
+  --md-accent-fg-color: var(--course-link);
+  --md-accent-fg-color--transparent: color-mix(in srgb, var(--course-link) 12%, transparent);
+  --md-typeset-a-color: var(--course-link);
+}
+
+/* ---- Header: plain page colour, one accent rule ----------------------- */
+
+.md-header,
+.md-tabs {
+  background-color: var(--md-default-bg-color);
+  color: var(--course-ink);
+}
+
+.md-header {
+  border-top: 4px solid var(--course-link);
+  box-shadow: none;
+}
+
+.md-header--shadow {
+  box-shadow: 0 1px 0 var(--course-rule);
+}
+
+.md-tabs {
+  border-bottom: 1px solid var(--course-rule);
+}
+
+.md-header__title {
+  font-weight: 700;
+  letter-spacing: -0.005em;
+}
+
+.md-tabs__link {
+  font-size: 0.75rem;
+  opacity: 1;
+  color: var(--course-muted);
+}
+
+.md-tabs__item--active .md-tabs__link,
+.md-tabs__link:is(:hover, :focus) {
+  color: var(--course-link);
+}
+
+.md-search__form {
+  background-color: var(--course-surface);
+}
+
+.md-search__input,
+.md-search__input::placeholder,
+.md-search__icon {
+  color: var(--course-muted);
+}
+
+/* ---- Type scale (≈1.25 ratio, 16px body) ------------------------------ */
+
+.md-typeset {
+  font-size: 0.8rem;
+  line-height: 1.65;
+}
+
+.md-typeset h1 {
+  font-size: 1.95em;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--course-ink);
+  margin-bottom: 0.9em;
+}
+
+.md-typeset h2 {
+  font-size: 1.45em;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin-top: 2em;
+}
+
+.md-typeset h3 {
+  font-size: 1.15em;
+  font-weight: 700;
+  margin-top: 1.6em;
+}
+
+.md-typeset h4 {
+  font-size: 1em;
+  font-weight: 700;
+}
+
+/* Comfortable measure for running text; tables and code may go wider. */
+.md-typeset > :is(p, ul, ol, dl, blockquote, .admonition, details, h1, h2, h3, h4) {
+  max-width: 38em;
+}
+
+.md-typeset code {
+  font-size: 0.88em;
+}
+
+.md-typeset table:not([class]) {
+  font-size: 0.75rem;
+  border: 1px solid var(--course-rule);
+  box-shadow: none;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--course-surface);
+  font-weight: 700;
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  font-size: 0.75rem;
+  box-shadow: none;
+}
+
+/* Visible keyboard focus everywhere. */
+:is(a, button, input, label, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--course-link);
+  outline-offset: 2px;
+}
+
+.md-typeset .md-button {
+  border-radius: 0.2rem;
+  font-weight: 700;
+  padding: 0.55em 1.2em;
+}
+
+.md-typeset .md-button--primary {
+  color: var(--course-on-accent);
+}
+
+.course-date {
+  color: var(--course-muted);
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+/* ---- Homepage --------------------------------------------------------- */
+
+.course-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.4rem;
+  padding-bottom: 2rem;
+  margin-bottom: 1.6rem;
+  border-bottom: 1px solid var(--course-rule);
+}
+
+@media screen and (min-width: 60em) {
+  .course-hero {
+    grid-template-columns: minmax(0, 1.6fr) minmax(14rem, 1fr);
+    gap: 3.2rem;
+    padding-top: 0.8rem;
+  }
+}
+
+.md-typeset .course-hero__title {
+  font-size: clamp(2rem, 1.3rem + 2.6vw, 3rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  margin: 0 0 1.2rem;
+  max-width: 12em;
+  text-wrap: balance;
+}
+
+.course-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 2rem;
+  margin: 0 0 1rem;
+}
+
+.course-facts dt {
+  font-size: 0.65rem;
+  color: var(--course-muted);
+}
+
+.md-typeset .course-facts dd {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.md-typeset .course-hero__org {
+  color: var(--course-muted);
+  font-size: 0.75rem;
+  margin: 0 0 1.4rem;
+}
+
+.md-typeset .course-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+/* Module track: the one distinctive element. A rail joins the modules
+   in teaching order; filled nodes are done, the ringed node is current. */
+
+.md-typeset .course-track__heading {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--course-muted);
+  margin: 0 0 0.8rem;
+  letter-spacing: 0;
+}
+
+.md-typeset .course-track__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset .course-track__item {
+  position: relative;
+  margin: 0;
+  padding: 0 0 1.1rem 1.6rem;
+}
+
+.md-typeset .course-track__item::before {
+  /* the rail */
+  content: "";
+  position: absolute;
+  left: 0.33rem;
+  top: 0.9rem;
+  bottom: -0.1rem;
+  width: 2px;
+  background: var(--course-rule);
+}
+
+.md-typeset .course-track__item:last-child::before {
+  display: none;
+}
+
+.md-typeset .course-track__item--done::before {
+  background: var(--course-link);
+}
+
+.md-typeset .course-track__item::after {
+  /* the node */
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.3rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 2px solid var(--course-rule);
+  background: var(--md-default-bg-color);
+}
+
+.md-typeset .course-track__item--done::after {
+  border-color: var(--course-link);
+  background: var(--course-link);
+}
+
+.md-typeset .course-track__item--current::after {
+  border-color: var(--course-link);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--course-link) 22%, transparent);
+}
+
+.md-typeset .course-track__item a {
+  display: grid;
+  color: var(--course-ink);
+  text-decoration: none;
+}
+
+.md-typeset .course-track__item a:is(:hover, :focus-visible) .course-track__title {
+  color: var(--course-link);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.course-track__number {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--course-muted);
+}
+
+.course-track__title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.course-track__item--upcoming .course-track__title {
+  font-weight: 400;
+}
+
+.course-track__status {
+  font-size: 0.65rem;
+  color: var(--course-muted);
+}
+
+.course-track__item--current .course-track__status {
+  color: var(--course-link);
+  font-weight: 700;
+}
+
+.course-home > h2:first-child {
+  margin-top: 0.4em;
+}
+
+/* Home has no sidebars; keep its content on a readable left column. */
+.course-home {
+  max-width: 44rem;
+}
+
+@media print {
+  .md-header,
+  .md-tabs,
+  .course-hero__actions {
+    display: none;
+  }
+}
+
+/* "Note" boxes mark placeholders and side information: keep them neutral
+   so they never compete with the course accent. */
+.md-typeset .admonition.note,
+.md-typeset details.note {
+  border-color: var(--course-rule);
+}
+
+.md-typeset .note > .admonition-title,
+.md-typeset .note > summary {
+  background-color: var(--course-surface);
+}
+
+.md-typeset .note > .admonition-title::before,
+.md-typeset .note > summary::before {
+  background-color: var(--course-muted);
+}

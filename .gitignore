@@ -1,0 +1,33 @@
+# Build output
+site/
+.cache/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+.zed/
+
+# Secrets: never commit
+.env
+.env.*
+*.pem
+*.key
+
+# Private academic records: these belong in faculty-private/, not here
+*roster*.csv
+*students*.csv
+*marks*.*
+*grades*.*
+*answer-key*
+*answer_key*
+*solutions*/
+*teacher-script*
+*faculty-notes*
+reports/

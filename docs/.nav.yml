@@ -1,0 +1,19 @@
+# Site navigation, read by the awesome-nav plugin.
+# Lectures inside a module folder are listed automatically.
+nav:
+  - index.md
+  - Course:
+      - syllabus.md
+      - course-plan.md
+      - announcements.md
+      - getting-started.md
+  - Modules:
+      - "module-*"
+  - assignments
+  - Practice:
+      - question-bank
+      - previous-year-questions
+      - practicals
+      - mini-projects
+  - resources
+  - faq

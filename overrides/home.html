@@ -1,0 +1,47 @@
+{% extends "main.html" %}
+
+{#- Homepage: course title, key facts and the module track, then index.md. -#}
+{% block content %}
+  {% set c = config.extra.course %}
+  <section class="course-hero" aria-labelledby="course-title">
+    <div class="course-hero__main">
+      <h1 id="course-title" class="course-hero__title">{{ c.name }}</h1>
+      <dl class="course-facts">
+        <div><dt>Course code</dt><dd>{{ c.code }}</dd></div>
+        <div><dt>Semester</dt><dd>{{ c.semester }}</dd></div>
+        <div><dt>Academic year</dt><dd>{{ c.academic_year | replace("-", "–") }}</dd></div>
+        <div><dt>Instructor</dt><dd>{{ c.instructor }}</dd></div>
+      </dl>
+      <p class="course-hero__org">
+        {{ c.department }}{% if c.college and c.college != "To be confirmed" %}, {{ c.college }}{% endif %}<br>
+        {{ c.university }}
+      </p>
+      <p class="course-hero__actions">
+        <a class="md-button md-button--primary" href="{{ 'syllabus/' | url }}">Read the syllabus</a>
+        <a class="md-button" href="{{ 'assignments/' | url }}">See assignments</a>
+      </p>
+    </div>
+
+    {% if config.extra.modules %}
+      <nav class="course-track" aria-label="Modules">
+        <h2 class="course-track__heading">Modules</h2>
+        <ol class="course-track__list">
+          {% for m in config.extra.modules %}
+            <li class="course-track__item course-track__item--{{ m.status }}"
+                {% if m.status == "current" %}aria-current="step"{% endif %}>
+              <a href="{{ m.path | url }}">
+                <span class="course-track__number">Module {{ m.number }}</span>
+                <span class="course-track__title">{{ m.title or "Title to be confirmed" }}</span>
+                <span class="course-track__status">{{ m.status_label }}</span>
+              </a>
+            </li>
+          {% endfor %}
+        </ol>
+      </nav>
+    {% endif %}
+  </section>
+
+  <div class="course-home">
+    {{ page.content }}
+  </div>
+{% endblock %}
