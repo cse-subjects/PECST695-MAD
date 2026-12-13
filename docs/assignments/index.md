@@ -8,10 +8,10 @@ before your first submission.
 
 | ID | Title | Module | Course outcomes | Released | Due | Marks |
 | -- | ----- | ------ | --------------- | -------- | --- | ----- |
-| [A01](A01.md) | Flutter setup, Hello World and Git | 1 | CO1 | To be confirmed | To be confirmed | 20 |
-| [A02](A02.md) | User interface design with Flutter widgets | 2 | CO2 | To be confirmed | To be confirmed | 20 |
-| [A03](A03.md) | State management, data persistence and debugging | 3 | CO3 | To be confirmed | To be confirmed | 20 |
-| [A04](A04.md) | Animations, security, testing and CI/CD | 4 | CO4, CO5 | To be confirmed | To be confirmed | 20 |
+| [A01](A01.md) | Flutter setup, Hello World and Git | 1 | CO1 | To be confirmed | To be confirmed | 15 |
+| [A02](A02.md) | User interface design with Flutter widgets | 2 | CO2 | To be confirmed | To be confirmed | 15 |
+| [A03](A03.md) | State management, data persistence and debugging | 3 | CO3 | To be confirmed | To be confirmed | 15 |
+| [A04](A04.md) | Animations, security, testing and CI/CD | 4 | CO4, CO5 | To be confirmed | To be confirmed | 15 |
 
 ## How the assignments cover the course outcomes
 
@@ -20,11 +20,11 @@ outcome.
 
 | Course outcome | Bloom's level | A01 | A02 | A03 | A04 | Course project |
 | -------------- | ------------- | --- | --- | --- | --- | -------------- |
-| CO1: Explain mobile development with Flutter and the platforms | K2 | 20 | | | | Milestone 1 |
-| CO2: Apply UI/UX principles, build responsive UIs | K3 | | 20 | | | Milestone 2 |
-| CO3: Experiment with state, networking and persistence | K4 | | | 20 | | Milestone 3 |
-| CO4: Apply security, test and debug | K5 | | | | 16 | Milestone 4 |
-| CO5: Set up CI/CD and deploy | K5 | | | | 4 | Milestone 4 |
+| CO1: Explain mobile development with Flutter and the platforms | K2 | 15 | | | | Milestone 1 |
+| CO2: Apply UI/UX principles, build responsive UIs | K3 | | 15 | | | Milestone 2 |
+| CO3: Experiment with state, networking and persistence | K4 | | | 15 | | Milestone 3 |
+| CO4: Apply security, test and debug | K5 | | | | 12 | Milestone 4 |
+| CO5: Set up CI/CD and deploy | K5 | | | | 3 | Milestone 4 |
 
 ## How the assignments cover the programme outcomes
 
