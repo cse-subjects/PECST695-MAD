@@ -9,7 +9,7 @@ type: {{type}}
 
 # {{id}}: {{title}}
 
-| | |
+| Item | Details |
 | --- | --- |
 | Released | {{released}} |
 | Due | {{due}} |
