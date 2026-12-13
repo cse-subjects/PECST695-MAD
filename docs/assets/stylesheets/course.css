@@ -371,3 +371,20 @@
 .md-typeset .note > summary::before {
   background-color: var(--course-muted);
 }
+
+/* "info" boxes (e.g. "From the syllabus") use the course accent, not
+   Material's default cyan. */
+.md-typeset .admonition.info,
+.md-typeset details.info {
+  border-color: var(--md-primary-fg-color);
+}
+
+.md-typeset .info > .admonition-title,
+.md-typeset .info > summary {
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 8%, transparent);
+}
+
+.md-typeset .info > .admonition-title::before,
+.md-typeset .info > summary::before {
+  background-color: var(--md-primary-fg-color);
+}

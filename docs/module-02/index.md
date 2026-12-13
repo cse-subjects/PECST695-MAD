@@ -12,7 +12,7 @@
 
 ## Assignment and project milestone
 
-**Assignment:** Design and implement a user interface using Flutter widgets.
+**Assignment:** Design and implement a user interface using Flutter widgets. Full details: [A02](../assignments/A02.md).
 
 **Milestone 2:** Enhance the project from module 1 with a multi-screen UI, navigation and customized themes. See [mini-projects](../mini-projects/index.md) for how the milestones build one project.
 

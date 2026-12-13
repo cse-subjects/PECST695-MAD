@@ -11,7 +11,7 @@
 
 ## Assignment and project milestone
 
-**Assignment:** Add advanced UI components and animations to the project, implement security measures in the Flutter application, and conduct thorough testing and debugging of the developed app.
+**Assignment:** Add advanced UI components and animations to the project, implement security measures in the Flutter application, and conduct thorough testing and debugging of the developed app. Full details: [A04](../assignments/A04.md).
 
 **Milestone 4:** Complete the project, integrating all features and preparing it for deployment. See [mini-projects](../mini-projects/index.md) for how the milestones build one project.
 

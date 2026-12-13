@@ -12,7 +12,7 @@
 
 ## Assignment and project milestone
 
-**Assignment:** Set up the Flutter environment and create a simple "Hello World" application. Use Git: cloning, committing, pushing and pulling.
+**Assignment:** Set up the Flutter environment and create a simple "Hello World" application. Use Git: cloning, committing, pushing and pulling. Full details: [A01](../assignments/A01.md).
 
 **Milestone 1:** Develop a basic app with a simple UI and basic functionality. See [mini-projects](../mini-projects/index.md) for how the milestones build one project.
 

@@ -11,7 +11,7 @@
 
 ## Assignment and project milestone
 
-**Assignment:** Develop an app with state management and data persistence.
+**Assignment:** Develop an app with state management and data persistence. Full details: [A03](../assignments/A03.md).
 
 **Milestone 3:** Enhance the project with state management, data persistence, and integration with a RESTful API or Firebase. See [mini-projects](../mini-projects/index.md) for how the milestones build one project.
 
