@@ -1,7 +1,19 @@
-# Module 4
+# Module 4: Industry Practices and App Deployment
 
-!!! note "To be confirmed"
-    The title and topics of this module will be added from the official syllabus.
+9 contact hours. Topics from the official syllabus:
+
+- Advanced UI components and animations
+- App security best practices
+- Testing and debugging Flutter applications
+- Continuous integration and continuous deployment (CI/CD) with Flutter
+- Publishing apps to Google Play Store and Apple App Store
+- Industry trends and the future of mobile development with Flutter
+
+## Assignment and project milestone
+
+**Assignment:** Add advanced UI components and animations to the project, implement security measures in the Flutter application, and conduct thorough testing and debugging of the developed app.
+
+**Milestone 4:** Complete the project, integrating all features and preparing it for deployment. See [mini-projects](../mini-projects/index.md) for how the milestones build one project.
 
 ## Lectures
 

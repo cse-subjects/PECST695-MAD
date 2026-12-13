@@ -1,7 +1,19 @@
-# Module 3
+# Module 3: Advanced Flutter Development
 
-!!! note "To be confirmed"
-    The title and topics of this module will be added from the official syllabus.
+9 contact hours. Topics from the official syllabus:
+
+- State management in Flutter: Provider, Riverpod and BLoC
+- Networking in Flutter: HTTP requests, JSON parsing, RESTful APIs
+- Data persistence: SQLite, SharedPreferences, Hive
+- Asynchronous programming with Dart: Futures, async/await and Streams
+- Integrating device features: camera, GPS, sensors
+- Working with Firebase: Authentication, Firestore, Cloud Functions
+
+## Assignment and project milestone
+
+**Assignment:** Develop an app with state management and data persistence.
+
+**Milestone 3:** Enhance the project with state management, data persistence, and integration with a RESTful API or Firebase. See [mini-projects](../mini-projects/index.md) for how the milestones build one project.
 
 ## Lectures
 

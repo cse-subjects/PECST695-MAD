@@ -8,10 +8,15 @@ hide:
 
 ## About this course
 
-!!! note "To be confirmed"
-    A short introduction to Mobile Application Development will appear here once the official
-    syllabus has been added. Until then, see the [syllabus page](syllabus.md)
-    for what is confirmed so far.
+You will learn to build mobile apps for Android and iOS from a single code
+base using Flutter and the Dart language. The course covers mobile platforms
+and app architectures (MVC, MVVM, BLoC), UI and UX design with Flutter
+widgets, state management, networking, data persistence and Firebase, and
+ends with security, testing, CI/CD and publishing to the app stores.
+
+Through the semester you build one app in four milestones, one per module,
+finishing with an app ready for deployment. See the [syllabus](syllabus.md)
+for the full topic list, outcomes and assessment.
 
 ## Latest announcements
 
@@ -30,7 +35,7 @@ and the instructor can see your work.
 - [Syllabus](syllabus.md): course objectives, outcomes, module topics and textbooks
 - [Course plan](course-plan.md): the week-by-week teaching schedule
 - [Question bank](question-bank/index.md) and [previous-year questions](previous-year-questions/index.md) for exam practice
-- [Practicals](practicals/index.md) and [mini-projects](mini-projects/index.md)
+- [Practicals](practicals/index.md) and the [course project](mini-projects/index.md)
 - [Resources](resources/index.md): textbooks, references and useful links
 - [Getting started](getting-started.md): new to this website or to GitHub? Start here.
 

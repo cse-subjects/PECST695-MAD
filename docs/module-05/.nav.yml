@@ -1,5 +1,0 @@
-title: "Module 5"
-nav:
-  - index.md
-  - glob: "lecture-*.md"
-    ignore_no_matches: true

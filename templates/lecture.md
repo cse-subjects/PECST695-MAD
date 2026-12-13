@@ -31,7 +31,7 @@ By the end of this lecture you should be able to:
 ## Examples
 
 <!-- Code example:
-```kotlin title="Example.kt"
+```dart title="main.dart"
 ```
 Diagram:
 ```mermaid

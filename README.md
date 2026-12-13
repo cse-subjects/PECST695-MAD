@@ -1,7 +1,7 @@
 # PECST695 Mobile Application Development
 
 Course materials for **Mobile Application Development** (PECST695), semester 6,
-Computer Science and Engineering, APJ Abdul Kalam Technological University (KTU), academic year 2026-2027.
+Computer Science and Engineering, Viswajyothi College of Engineering and Technology, APJ Abdul Kalam Technological University (KTU), academic year 2026-2027.
 
 Instructor: Rahul Babu
 
@@ -24,11 +24,10 @@ same material as source files, so you can download or clone everything at once.
 
 ## Modules
 
-- [Module 1](docs/module-01/)
-- [Module 2](docs/module-02/)
-- [Module 3](docs/module-03/)
-- [Module 4](docs/module-04/)
-- [Module 5](docs/module-05/)
+- [Module 1: Fundamentals of Mobile Application Development](docs/module-01/)
+- [Module 2: User Interface Design and User Experience](docs/module-02/)
+- [Module 3: Advanced Flutter Development](docs/module-03/)
+- [Module 4: Industry Practices and App Deployment](docs/module-04/)
 
 Each module folder has its lecture notes (`lecture-NN.md`), downloadable
 slides and PDFs (`files/`) and source code (`examples/`).
