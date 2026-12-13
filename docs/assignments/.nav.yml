@@ -2,4 +2,5 @@ title: Assignments
 nav:
   - index.md
   - submission-guide.md
-  - "A*.md"
+  - glob: "A*.md"
+    ignore_no_matches: true
